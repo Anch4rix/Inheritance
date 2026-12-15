@@ -22,7 +22,9 @@ int main()
 		std::cout << "\nOptions:\n"
 				  << "I) Buy New Item \n"
 				  << "R) Remove Item\n"
-				  << "O) Output Items\n";
+				  << "O) Output Items\n"
+				  << "T) Talk to honey bee\n";
+					
 		
 		// Get the Input from the user
 		char input = Utilities::GetPlayerInput();
