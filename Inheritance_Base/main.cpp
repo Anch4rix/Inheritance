@@ -34,7 +34,7 @@ int main()
 		// ---------------------------- For testing only! ----------------------------------
 		case 'I':
 		{
-			Item i("Potion", 150);
+			Item i("Potion", 300);
 			player.BuyItem(i);
 			break;
 		}
